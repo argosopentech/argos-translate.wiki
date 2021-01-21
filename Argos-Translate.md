@@ -1,4 +1,4 @@
-Most information on the [wiki](https://github.com/argosopentech/argos-translate).
+Most information on the [README](https://github.com/argosopentech/argos-translate).
 
 ### Projects using Argos Translate
 [LibreTranslate](https://github.com/uav4geo/LibreTranslate) - Translation API on top of Argos Translate
