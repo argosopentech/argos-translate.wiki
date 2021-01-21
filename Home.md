@@ -1,1 +1,1 @@
-Welcome to the argos-translate wiki!
+[GitHub](https://github.com/argosopentech/argos-translate)
