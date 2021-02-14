@@ -1,1 +1,1 @@
-[GitHub](https://github.com/argosopentech/argos-translate)
+Information on [GitHub project page](https://github.com/argosopentech/argos-translate)
