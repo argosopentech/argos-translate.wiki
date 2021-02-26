@@ -2,3 +2,4 @@
 - [Astian Translate](https://astian.org/en/astian-translate-free-and-open-source-translations/) - Hosted version of LibreTranslate
   - [Article about it](https://www.heise.de/news/Astian-Translate-Open-Source-Uebersetzungen-in-neun-Sprachen-5028373.html)
 - ['translate' on Node.js](https://github.com/franciscop/translate) - Node.js package for translating, has a LibreTranslate integration.
+- [libretranslate (rust)](https://lib.rs/crates/libretranslate) - LibreTranslate Rust library
