@@ -1,3 +1,4 @@
 - [Brodie Robertson | Argos Translate: Who Needs Google Translate!!](https://www.youtube.com/watch?v=1yLSLgeFzYY)
 - [quidsup | Argos Translate - Open Source Offline Translation](https://www.youtube.com/watch?v=geMs9dxl1N8)
 - [Hana Nining Eka Nur Jayanti | "Argos Translate | Ubuntu 20.04"](https://www.youtube.com/watch?v=W_EzM2WrHB4)
+- [Astian Translate: Open-Source-Übersetzungen in neun Sprachen](https://www.heise.de/news/Astian-Translate-Open-Source-Uebersetzungen-in-neun-Sprachen-5028373.html)
