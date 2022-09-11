@@ -1,0 +1,1 @@
+- [FortyTwo IT | Training Argos Translate Models using vast.ai](https://libretranslate.fortytwo-it.com/training.php)
